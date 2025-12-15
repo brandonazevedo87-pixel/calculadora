@@ -1,0 +1,8 @@
+{
+  "name": "StealthCalc",
+  "description": "A functional calculator that records audio and video in the background.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
